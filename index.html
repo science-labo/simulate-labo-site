@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSE Lab | マイクロスケール実験で理科教育をアップデート</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+        body { font-family: 'Noto Sans JP', sans-serif; }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0d9488 0%, #0f172a 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="bg-teal-600 text-white p-2 rounded-lg">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight text-slate-900">MSE Lab</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#about" class="hover:text-teal-600">MSEとは</a>
+                    <a href="#experiments" class="hover:text-teal-600">実験レシピ</a>
+                    <a href="#kit" class="hover:text-teal-600">教材キット</a>
+                    <a href="#download" class="hover:text-teal-600">資料集</a>
+                </div>
+                <div>
+                    <a href="#contact" class="bg-teal-600 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-teal-700 transition">お問い合わせ</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                準備10分、片付け5分。<br>実験の時間を「思考の時間」に。
+            </h1>
+            <p class="text-lg md:text-xl text-teal-100 mb-10 max-w-2xl mx-auto">
+                マイクロスケール実験（MSE）は、極少量の試薬で行う科学教育。
+                安全・時短・低コストで、GIGAスクール時代の新しい実験スタイルを提案します。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#experiments" class="bg-white text-teal-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-teal-50 shadow-lg">
+                    実験動画を見る
+                </a>
+                <a href="#kit" class="bg-teal-500/30 backdrop-blur-sm border border-teal-400 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-teal-500/50 shadow-lg">
+                    教材キットの詳細
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats/Benefits -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-6">
+                    <div class="text-teal-600 text-4xl mb-4"><i class="fas fa-stopwatch"></i></div>
+                    <h3 class="text-xl font-bold mb-2">準備・片付けを80%削減</h3>
+                    <p class="text-slate-600">大型装置を使わないため、授業前後の負担を劇的に減らします。</p>
+                </div>
+                <div class="p-6">
+                    <div class="text-teal-600 text-4xl mb-4"><i class="fas fa-shield-halved"></i></div>
+                    <h3 class="text-xl font-bold mb-2">圧倒的な安全性</h3>
+                    <p class="text-slate-600">試薬の使用量は数滴。万が一の事故リスクを最小限に抑えます。</p>
+                </div>
+                <div class="p-6">
+                    <div class="text-teal-600 text-4xl mb-4"><i class="fas fa-comments"></i></div>
+                    <h3 class="text-xl font-bold mb-2">深い探究と議論</h3>
+                    <p class="text-slate-600">作業時間を短縮し、結果の考察や対話に時間を割くことができます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Experiments Section -->
+    <section id="experiments" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">1分でわかる実験レシピ</h2>
+                    <p class="text-slate-600 text-lg">忙しい先生のための、予習いらずの実験動画ガイド。</p>
+                </div>
+                <a href="#" class="text-teal-600 font-bold hover:underline">もっと見る <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Experiment 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover border border-slate-200">
+                    <div class="aspect-video bg-slate-200 flex items-center justify-center relative group">
+                        <i class="fas fa-play text-4xl text-teal-600 opacity-80"></i>
+                        <span class="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">0:58</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-teal-600 uppercase tracking-wider">中1 理科</span>
+                        <h4 class="text-lg font-bold mt-1 mb-2">水溶液の性質とpH測定</h4>
+                        <p class="text-sm text-slate-500 mb-4">セルプレートと点眼瓶を使った、廃液ゼロのpH判定実験。</p>
+                        <div class="flex gap-2">
+                            <span class="text-[10px] bg-slate-100 px-2 py-1 rounded">#準備3分</span>
+                            <span class="text-[10px] bg-slate-100 px-2 py-1 rounded">#低コスト</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Experiment 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover border border-slate-200">
+                    <div class="aspect-video bg-slate-200 flex items-center justify-center relative">
+                         <i class="fas fa-play text-4xl text-teal-600 opacity-80"></i>
+                         <span class="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">1:15</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-teal-600 uppercase tracking-wider">中2 理科</span>
+                        <h4 class="text-lg font-bold mt-1 mb-2">酸化と還元のミクロ観察</h4>
+                        <p class="text-sm text-slate-500 mb-4">マイクロチップを用いた少量の金属酸化反応。反応の瞬間を逃しません。</p>
+                        <div class="flex gap-2">
+                            <span class="text-[10px] bg-slate-100 px-2 py-1 rounded">#時短</span>
+                            <span class="text-[10px] bg-slate-100 px-2 py-1 rounded">#安全</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Experiment 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card-hover border border-slate-200">
+                    <div class="aspect-video bg-slate-200 flex items-center justify-center relative">
+                        <i class="fas fa-play text-4xl text-teal-600 opacity-80"></i>
+                        <span class="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">0:45</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-teal-600 uppercase tracking-wider">高 化学基礎</span>
+                        <h4 class="text-lg font-bold mt-1 mb-2">滴定のマイクロ化</h4>
+                        <p class="text-sm text-slate-500 mb-4">ビュレットを使わない中和滴定。1人1セットで定量分析の原理を理解。</p>
+                        <div class="flex gap-2">
+                            <span class="text-[10px] bg-slate-100 px-2 py-1 rounded">#1人1セット</span>
+                            <span class="text-[10px] bg-slate-100 px-2 py-1 rounded">#定量的</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materials Section (Phase 4: Monetization) -->
+    <section id="kit" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="bg-teal-900 rounded-3xl overflow-hidden flex flex-col md:flex-row shadow-2xl">
+                <div class="md:w-1/2 p-10 md:p-16 text-white flex flex-col justify-center">
+                    <h2 class="text-3xl font-bold mb-6">「40人クラス分」を、片手で運べるサイズに。</h2>
+                    <p class="text-teal-100 mb-8 leading-relaxed">
+                        MSE専用の「授業導入キット」を開発しました。
+                        一般の教材店では手に入りにくい精密点眼瓶、専用セルプレート、マイクロチップを1クラス分セットにしてお届けします。
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-teal-400"></i> 管理が楽な専用収納ケース付き</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-teal-400"></i> 1セットあたり数百円の圧倒的コストパフォーマンス</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-teal-400"></i> 試薬を含まない「器具のみ」構成で即導入可能</li>
+                    </ul>
+                    <button class="bg-teal-500 hover:bg-teal-400 text-white font-bold py-4 rounded-xl shadow-lg transition">製品カタログをダウンロード</button>
+                </div>
+                <div class="md:w-1/2 bg-slate-200 flex items-center justify-center p-12">
+                    <!-- Placeholder for Kit Image -->
+                    <div class="text-slate-400 flex flex-col items-center">
+                        <i class="fas fa-box-open text-9xl mb-4"></i>
+                        <span class="font-bold">MSE STARTER KIT 1.0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads (Phase 2) -->
+    <section id="download" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">無料ダウンロード資料</h2>
+            <p class="text-slate-600 mb-12">先生が自由に改変できるWord形式のワークシートを用意しました。</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <i class="far fa-file-word text-blue-500 text-3xl mb-4"></i>
+                    <h5 class="font-bold text-sm">pH測定ワークシート</h5>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <i class="far fa-file-pdf text-red-500 text-3xl mb-4"></i>
+                    <h5 class="font-bold text-sm">MSE安全管理マニュアル</h5>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <i class="far fa-file-word text-blue-500 text-3xl mb-4"></i>
+                    <h5 class="font-bold text-sm">酸化還元観察ログ</h5>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                    <i class="far fa-file-excel text-green-500 text-3xl mb-4"></i>
+                    <h5 class="font-bold text-sm">予算申請用見積書案</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community & SNS -->
+    <section class="py-20 bg-teal-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6">先生方のコミュニティに参加しませんか？</h2>
+            <p class="text-teal-100 mb-10 max-w-xl mx-auto">
+                最新の実験レシピや現場での導入事例をSNSで発信中。
+                公式LINEでは、実験のコツや器具の選定に関する相談も受け付けています。
+            </p>
+            <div class="flex justify-center gap-6">
+                <a href="#" class="text-4xl hover:text-teal-200 transition"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="text-4xl hover:text-teal-200 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-4xl hover:text-teal-200 transition"><i class="fab fa-line"></i></a>
+                <a href="#" class="text-4xl hover:text-teal-200 transition"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-2">
+                <div class="flex items-center gap-2 text-white mb-6">
+                    <i class="fas fa-flask text-teal-500"></i>
+                    <span class="text-xl font-bold">MSE Lab</span>
+                </div>
+                <p class="text-sm leading-relaxed max-w-sm">
+                    私たちは、科学実験のマイクロスケール化を通じて、日本の理科教育における教員の働き方改革と、生徒の主体的な探究活動の実現に貢献します。
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">サービス</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-white">実験動画ライブラリ</a></li>
+                    <li><a href="#" class="hover:text-white">教材キット販売</a></li>
+                    <li><a href="#" class="hover:text-white">校内研修プログラム</a></li>
+                    <li><a href="#" class="hover:text-white">出前授業</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">運営元</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-white">MSE Lab 事務局</a></li>
+                    <li><a href="#" class="hover:text-white">プライバシーポリシー</a></li>
+                    <li><a href="#" class="hover:text-white">特定商取引法に基づく表記</a></li>
+                    <li><a href="#" class="hover:text-white">お問い合わせ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-800 text-center text-xs">
+            &copy; 2024 MSE Lab. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
